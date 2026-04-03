@@ -1,0 +1,127 @@
+.cta-sec {
+  width: 100%;
+  background: #212121;
+  padding: 40px 20px;
+}
+
+.cta-sec__inner {
+  max-width: 680px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: stretch;
+}
+
+.cta-sec__inner > * {
+  width: 100%;
+}
+
+.cta-sec__texts {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+  width: 100%;
+}
+
+.cta-sec__body {
+  font-size: 16px;
+  font-weight: 400;
+  color: #ffffff;
+  letter-spacing: -0.32px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.cta-sec__body--bold {
+  font-weight: 700;
+}
+
+.cta-sec__bold {
+  font-family: 'GmarketSans', 'GMarket Sans', sans-serif;
+  font-size: clamp(18px, 2.8vw, 20px);
+  font-weight: 700;
+  letter-spacing: -0.4px;
+  line-height: 1.4;
+  margin: 0;
+  background: linear-gradient(90deg, #3bf3f1 0%, #6d2ef2 50%, #3bf3f1 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: text-shimmer 3s linear infinite;
+}
+
+@keyframes text-shimmer {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+
+.cta-sec__video-card {
+  border-radius: 24px;
+  border: none;
+  border-bottom: 2px solid #3bf3f1;
+  background: #ffffff;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.cta-sec__video-wrap {
+  width: 100%;
+  padding-top: 62.4%; /* 312/500 */
+  position: relative;
+  overflow: hidden;
+  border-radius: 23px 23px 0 0;
+  background: #000;
+}
+
+.cta-sec__video-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cta-sec__video-iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  border: none;
+}
+
+.cta-sec__video-body {
+  padding: 16px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: center;
+  align-items: center;
+}
+
+.cta-sec__video-grad {
+  background: linear-gradient(90deg, #3bf3f1 0%, #6d2ef2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.cta-sec__video-title {
+  font-size: clamp(16px, 2.8vw, 20px);
+  font-weight: 700;
+  color: #212121;
+  letter-spacing: -0.4px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.cta-sec__video-sub {
+  font-size: 14px;
+  font-weight: 400;
+  color: #555555;
+  letter-spacing: -0.28px;
+  margin: 0;
+}

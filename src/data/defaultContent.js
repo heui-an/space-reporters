@@ -1,0 +1,140 @@
+export const defaultContent = {
+  header: {
+    title: '우주 기자단 소개',
+  },
+  hero: {
+    titleGrad1: '국내 우주 산업 현장',
+    titleMid: '부터',
+    titleGrad2: 'NASA',
+    titleEnd: '까지, 우리가 간다!',
+    subtitle: '우주로 꿈을 발사하세요!',
+    planetImg: null,
+    spaceshipImg: null,
+    starSmallImg: null,
+    starLargeImg: null,
+  },
+  about: {
+    title: '어린이 우주 기자단은?',
+    subtitle: '우주를 꿈꾸는 초등학생들을 위해\n우주와 관련한 다양한 미션을 담았습니다.',
+    activities: [
+      { badge: '온라인 미션 수행', text: '나만의 창의적인 아이디어를 글과 그림으로 정리해요.' },
+      { badge: '현장 미션 수행', text: '국내 우주항공 현장을 직접 방문하고 취재해요.' },
+      { badge: '우주 페스티벌과 우주 캠프 참가', text: '우수 참가자와 함께 교류하며 우주 경험을 넓혀요.' },
+      { badge: 'NASA 취재', text: '최종 어린이 우주인으로 선발되면 미국 취재 기회를 전액 지원해요.' },
+    ],
+  },
+  quote: {
+    body1: '국내 우주항공 현장에서 전문가를 직접 만나\n나만의 시선으로 우주를 취재하고 기사로 기록해요.\n\n우주 기자단 활동은 ',
+    bodyBold: '결과보다 과정에 의미',
+    body2: '를 둡니다.',
+    bold: '상상하고, 질문하고, 기록하며\n우주를 경험해 보세요.',
+  },
+  howToApply: {
+    steps: [
+      { step: 'STEP 1', label: '동아사이언스\n회원가입', bold: false },
+      { step: 'STEP 2', label: '팝플 로그인', bold: false },
+      { step: 'STEP 3', label: '우주 기자단\n3기 신청', bold: true },
+    ],
+    recruitInfo: [
+      { label: '모집 기간', value: '2026. 03. 06 ~ 상시', sub: '' },
+      { label: '모집 대상', value: '우주를 사랑하는 모든 초등학생', sub: '* 1기 / 2기 신청자 재신청 가능', subRed: false },
+      { label: '참가 비용', value: '전액 무료', sub: '* 일부 프로그램 유료', subRed: true },
+      { label: '활동 기간', value: '2026. 03 ~ 2026. 11', sub: '' },
+      { label: '활동 방법', value: '현장 미션 및 온라인 미션 수행', sub: '' },
+    ],
+  },
+  benefits: {
+    title: '활동 혜택',
+    subtitle: '우주 기자단 활동, 하나하나가 특별한 경험이에요.',
+    items: [
+      {
+        badge: '활동 혜택 1',
+        title: '우주 기자단만 갈 수 있는 국내 우주항공 특별 취재',
+        text: '현장 미션에서 취재한 내용을 팝콘플래닛에서 기사로 기록하고, 기자단 친구들과 소통해요. 온라인, 현장 미션에 15회 이상 참여한 경우, 우주 기자단 수료증을 발급합니다.',
+        img: null,
+      },
+      {
+        badge: '활동 혜택 2',
+        title: '우수 참가자에게 주어지는 특별한 프로그램',
+        text: '현장 미션과 온라인 미션을 열심히 수행하면 어린이 우주 홍보대사 30인으로 선발될 수 있어요! 어린이 우주 홍보대사에게는 특별한 굿즈도 제공됩니다.\n\n함께 활동한 친구들과 우주 페스티벌·우주 캠프에서 다시 만나 소통하고 교류하며 꿈을 더 크게 키워 가요.',
+        img: null,
+      },
+      {
+        badge: '활동 혜택 3',
+        title: '우주 기자단 활동의 마무리, NASA 취재',
+        text: "우주 기자단으로 활동하며 쌓은 경험을 바탕으로 최종 '어린이 우주인'으로 선발되면 NASA 미국 취재 기회를 전액 지원합니다. (어린이 우주인 외 해외 취재를 희망하는 어린이 우주 홍보대사는 탐방비를 부담해야 합니다.)",
+        img: null,
+      },
+      {
+        badge: '활동 혜택 4',
+        title: '우주 기자단에게만 주어지는 특별 배지',
+        text: '매주 발표되는 MVP에 많이 선정될수록 배지 단계가 올라가요. 모두 우주 배지를 향해 열심히 미션을 수행해 보세요!',
+        img: null,
+      },
+    ],
+  },
+  live: {
+    title: '3기 우주 기자단',
+    titleYellow: '특별 혜택',
+    badge: '우주 기자단 튜토리얼 라이브를 진행합니다.',
+    youtubeId: 'GyXJxos7jnY',
+    text1: '우주 기자단 활동은 어떻게 진행될까요?\n기사는 어떻게 쓰면 좋을까요?\n여러분을 위해 우주 기자단 소개부터 기사 쓰는 방법까지 어린이 눈높이에 맞춰 알려주는\n온라인 라이브 튜토리얼 미션을 준비했어요.',
+    text2: '라이브에 참여하고, 3기 우주 기자단의\n첫 번째 미션에 참여해 보세요!',
+  },
+  previousActivities: {
+    title: '우주 기자단 이전 활동',
+    subtitle: '우주 기자단이 다녀온 취재 현장을 만나보세요!',
+    articles: [
+      {
+        source: '동아사이언스',
+        sourceBg: '#212121',
+        title: '"우주 공학자 꿈에 한걸음 더"…어린이 우주 기자, 美 우주개발 최전선 탐방',
+        img: null,
+      },
+      {
+        source: '동아사이언스',
+        sourceBg: '#212121',
+        title: '"탐사로버 개발하고 우주자원 채굴할래요"…美 NASA 가는 \'어린이 우주인\'의 꿈',
+        img: null,
+      },
+      {
+        source: '어린이과학동아',
+        sourceBg: '#fe342a',
+        title: '어린이 우주인들을 위한 축제 열리다, 우주 비 마이 우주인?',
+        img: null,
+      },
+    ],
+    btnText: '기사 전체보기',
+  },
+  cta: {
+    textBold: '우주인을 꿈꾸고, 우주에 도전할 수 있는\n어린이 우주 기자단이 3기를 모집합니다!',
+    text: '어린이 우주 기자단에는 다양한 국내 우주 기관/기업을 견학할 수 있는 특별한 기회가 주어집니다.\n온라인, 현장 미션을 성실하게 수행하면 수료증을 받을 수 있습니다.\n최종 어린이 우주인이 되면 무료 해외 취재 혜택까지!\nNASA와 우주 관련 기업 등 꿈꿔왔던 해외 취재의 주인공은 바로 여러분입니다.\n\n우주 미션을 하나씩 수행하며\n미래 우주인으로 한 걸음씩 성장해요.',
+    textBottom: '3기 어린이 우주 기자단,\n지금 신청하세요!',
+    youtubeId: '2oSA7CzJbrE',
+    count: 1832,
+    videoTitleLine1prefix: '2기에는 ',
+    videoTitleLine1suffix: '명의',
+    videoTitleLine2: '우주 기자단이 함께했어요!',
+    videoSub: '어린이과학동아 기자와 함께 우주 현장으로 출동!',
+  },
+  partners: {
+    organizersTitle: '주최/주관',
+    partnersTitle: '파트너사',
+    organizers: [
+      { alt: '동아사이언스', img: null },
+    ],
+    partners: [
+      { alt: 'KOLON', img: null },
+      { alt: '한국항공우주연구원', img: null },
+      { alt: '한국항공우주산업주식회사 KAI', img: null },
+      { alt: 'TELEPIX', img: null },
+      { alt: 'Scientry', img: null },
+      { alt: '광주과학기술원 GIST', img: null },
+      { alt: 'KAIST 우주연구원', img: null },
+      { alt: 'SPACEMAP', img: null },
+    ],
+  },
+  ctaButton: {
+    text: '우주 기자단 신청하기',
+  },
+};

@@ -1,0 +1,54 @@
+.partners {
+  width: 100%;
+  background: #f7f7f7;
+  padding: 40px 20px;
+}
+
+.partners__inner {
+  max-width: 680px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.partners__group {
+  max-width: 500px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.partners__group-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #212121;
+  letter-spacing: -0.32px;
+  margin: 0;
+}
+
+.partners__logo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.logo-card {
+  background: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #eeeeee;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+}
+
+.logo-card__img {
+  max-width: 100%;
+  max-height: 24px;
+  object-fit: contain;
+  display: block;
+}

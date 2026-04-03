@@ -1,0 +1,102 @@
+.about {
+  width: 100%;
+  background: #3bf3f1;
+  padding: 40px 20px;
+}
+
+.about__inner {
+  max-width: 680px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.about__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 500px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.about__card {
+  background: #ffffff;
+  border-radius: 16px 16px 16px 0;
+  border-right: 2px solid #3f1b8c;
+  border-bottom: 2px solid #3f1b8c;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+  cursor: pointer;
+}
+.about__card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(63, 27, 140, 0.15);
+}
+.about__card:active {
+  transform: translateY(-1px);
+}
+
+.about__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 20px;
+  background: #3f1b8c;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.28px;
+  align-self: flex-start;
+}
+
+.about__text {
+  font-size: 14px;
+  font-weight: 500;
+  color: #212121;
+  letter-spacing: -0.28px;
+  line-height: 1.43;
+  margin: 0;
+}
+
+.about .section-title-block {
+  text-align: center;
+  align-items: center;
+}
+
+/* Shared section title styles */
+.section-title-block {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.section-title {
+  font-size: clamp(22px, 3.3vw, 26px);
+  font-weight: 400;
+  letter-spacing: -0.48px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.section-title--purple { color: #3f1b8c; }
+.section-title--white  { color: #ffffff; }
+.section-title--dark   { color: #212121; }
+.section-title--teal   { color: #3bf3f1; }
+
+.section-sub {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.28px;
+  margin: 0;
+  line-height: 1.43;
+  white-space: pre-line;
+}
+
+.section-sub--purple { color: #3f1b8c; }
+.section-sub--white  { color: rgba(255,255,255,0.7); }
+.section-sub--dark   { color: #555555; }

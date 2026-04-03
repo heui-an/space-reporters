@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "space-reporters dev",
+      "runtimeExecutable": "bun",
+      "runtimeArgs": ["run", "dev", "--port", "5173"],
+      "port": 5173
+    },
+    {
+      "name": "space-reporters preview",
+      "runtimeExecutable": "bun",
+      "runtimeArgs": ["run", "preview", "--port", "4173"],
+      "port": 4173
+    }
+  ]
+}

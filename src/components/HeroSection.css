@@ -1,0 +1,95 @@
+.hero {
+  position: relative;
+  width: 100%;
+  background: #212121;
+  overflow: visible;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  box-sizing: border-box;
+  z-index: 1;
+}
+
+/* ── Text content ───────────────────────────── */
+.hero__content {
+  position: relative;
+  z-index: 1;
+  width: min(400px, 90%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+}
+
+.hero__title {
+  font-family: 'GmarketSans', 'GMarket Sans', sans-serif;
+  font-size: clamp(24px, 6.6vw, 34px);
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.72px;
+  line-height: 1.35;
+  margin: 0;
+  white-space: pre-line;
+  word-break: keep-all;
+}
+
+.hero__title-grad {
+  background: linear-gradient(90deg, #3bf3f1 0%, #6d2ef2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero__sub {
+  font-size: 16px;
+  font-weight: 500;
+  color: #eeeeee;
+  letter-spacing: -0.32px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* ── Illustrations — float over the next section ── */
+.hero__deco {
+  position: absolute;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Spaceship — 섹션 중앙(50%) 기준 +94px */
+.hero__deco--spaceship {
+  top: 150px;
+  left: calc(50% + 94px);
+  width: 78px;
+}
+
+/* Planet — 섹션 중앙(50%) 기준 -160px */
+.hero__deco--planet {
+  top: 148px;
+  left: calc(50% - 160px);
+  width: 62px;
+}
+
+/* Small star — 섹션 중앙(50%) 기준 -184px */
+.hero__deco--star-sm {
+  top: 132px;
+  left: calc(50% - 184px);
+  width: 16px;
+}
+
+/* Large star — 섹션 중앙(50%) 기준 +156px */
+.hero__deco--star-lg {
+  top: 20px;
+  left: calc(50% + 156px);
+  width: 20px;
+}
+
+/* ── 별 반짝임 ── */
+@keyframes twinkle {
+  0%, 100% { filter: brightness(1) drop-shadow(0 0 2px rgba(253, 216, 8, 0.4)); }
+  50%       { filter: brightness(1.8) drop-shadow(0 0 8px rgba(253, 216, 8, 0.9)); }
+}
+.hero__deco--star-sm { animation: twinkle 1.6s ease-in-out infinite; }
+.hero__deco--star-lg { animation: twinkle 2.2s ease-in-out infinite 0.7s; }
